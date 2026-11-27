@@ -62,28 +62,28 @@ When routing advances from simple forwarding to controlled intelligent schedulin
 
 Figure: Three capabilities Rise Router brings to enterprise AI delivery at scale
 
-- Unified service access reduces multi-model governance and integration costs\
+- Unified service access reduces multi-model governance and integration costs
   Applications connect only to a fixed route ID. Model upgrades, additions, retirement and policy changes are handled centrally at the routing layer, without application code changes. This reduces repeated integration work and modifications caused by model version changes, lowering the maintenance burden of enterprise multi-model architectures.
 
 &nbsp;
 
-- Protect core business delivery SLAs and distinguish business priorities\
+- Protect core business delivery SLAs and distinguish business priorities
   Routine question-answering requests are directed to lightweight models, freeing full-capability model resources for coding, complex reasoning and core Agent workloads. More importantly, Rise Router considers model selection, queuing, retries and rework together in delivery time, rather than focusing only on the cost of an individual inference. This avoids hidden losses from repeated follow-up questions and reruns when a task is assigned to an unsuitable smaller model, balancing responsiveness for routine tasks with delivery quality for critical work.
 
 &nbsp;
 
-- Make better use of existing compute and improve AI return on investment\
+- Make better use of existing compute and improve AI return on investment
   On existing private GPU hardware, intelligent model selection through Rise Router can increase the overall workload capacity compared with forcing every request onto a full-capability model. Combined with the gateway's precise metering and operational dashboards, enterprises can calculate returns by department, scenario and actual model used. Look at the data before expanding capacity, and find a practical balance among business results, delivery time and compute costs.
 
 To learn about Rise Router's intelligent model-routing architecture or evaluate the ROI of multi-model traffic distribution on your existing cluster, call 400-605-2336 to contact RiseUnion's consulting team.
 
-END\
+END
 
 ### About RiseUnion
 
-Beijing RiseUnion Technology Co., Ltd. (RiseUnion) is a software provider with full-stack compute infrastructure service capabilities. Through a unified AI compute management platform, it offers an end-to-end solution for GPU cluster scheduling, large-model training and inference services, cloud-edge collaboration and compute operations. It has completed compatibility certification with more than 10 domestic chip vendors and has partnered with 4Paradigm to open-source ModelSphere, an adaptive large-model inference infrastructure platform. RiseUnion is recognized as a national high-tech enterprise and a Beijing specialized and innovative SME, and leads the AIIC Compute Resource Pooling Working Group. It has achieved large-scale production deployments in finance, government and enterprise, defense, transportation, healthcare and other industries.\
+Beijing RiseUnion Technology Co., Ltd. (RiseUnion) is a software provider with full-stack compute infrastructure service capabilities. Through a unified AI compute management platform, it offers an end-to-end solution for GPU cluster scheduling, large-model training and inference services, cloud-edge collaboration and compute operations. It has completed compatibility certification with more than 10 domestic chip vendors and has partnered with 4Paradigm to open-source ModelSphere, an adaptive large-model inference infrastructure platform. RiseUnion is recognized as a national high-tech enterprise and a Beijing specialized and innovative SME, and leads the AIIC Compute Resource Pooling Working Group. It has achieved large-scale production deployments in finance, government and enterprise, defense, transportation, healthcare and other industries.
 
-RiseUnion is committed to making compute as readily available as water and electricity, building an intelligent, controllable and efficient computing foundation for enterprise AI transformation.\
+RiseUnion is committed to making compute as readily available as water and electricity, building an intelligent, controllable and efficient computing foundation for enterprise AI transformation.
 
 For more information, visit **riseunion.ai** or call **400-605-2336.**
 

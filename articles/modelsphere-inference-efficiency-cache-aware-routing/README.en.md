@@ -78,15 +78,15 @@ ModelSphere organizes this work around specific models, hardware and workloads, 
 
 How much business the same compute can support ultimately depends on these concrete choices: execute necessary computation more efficiently, reuse existing results, and keep waits within acceptable business limits.
 
-END\
+END
 
 ![Image](./images/inline-04.webp)
 
 ModelSphere is now officially open source on GitHub under the **Apache 2.0 license.** We want to share engineering experience gained from large financial institutions, centrally administered and other state-owned enterprises, and leading internet businesses with the wider open-source community and developers.
 
-👉**GitHub repository**：\
+👉**GitHub repository**：
 
-github.com/modelsphere/modelsphere\
+github.com/modelsphere/modelsphere
 
 ⭐️If ModelSphere's design addresses your challenges, please give it a **Star**—your attention and Issue feedback help us keep improving.💬Want to evaluate deployment and optimization options for your business together? Start a discussion on GitHub or leave a message on our WeChat account.
 
@@ -94,7 +94,7 @@ github.com/modelsphere/modelsphere\
 
 Beijing RiseUnion Technology Co., Ltd. (RiseUnion) focuses on AI compute management and scheduling. It has completed compatibility certification with more than 10 domestic chip vendors and is a core contributor to the CNCF Sandbox project HAMi. The company is recognized as a national high-tech enterprise and a Beijing specialized and innovative SME, and leads the AIIC Compute Resource Pooling Working Group. It has achieved large-scale production deployments in finance, government and enterprise, defense, transportation, healthcare and other industries.
 
-RiseUnion is committed to making compute as readily available as water and electricity, building an intelligent, controllable and efficient computing foundation for enterprise AI transformation.\
+RiseUnion is committed to making compute as readily available as water and electricity, building an intelligent, controllable and efficient computing foundation for enterprise AI transformation.
 
 For more information, visit **riseunion.ai** or call **400-605-2336.**
 
