@@ -6,10 +6,13 @@
 
 ## 文章目录
 
-共 117 篇，按发布时间倒序排列。
+共 120 篇，按发布时间倒序排列。
 
 | 发布时间（北京时间） | 文章 | 官网 |
 | --- | --- | --- |
+| 2026-11-26 09:52 | [私有化大模型多模型乱局：Rise Router 如何平衡算力、成本与业务需求](./articles/rise-router-private-multi-model-routing/README.md) | [阅读](https://www.theriseunion.com/zh/blog/rise-router-private-multi-model-routing.html) |
+| 2026-11-23 10:03 | [同样的模型和算力，推理效率为什么不同？](./articles/modelsphere-inference-efficiency-cache-aware-routing/README.md) | [阅读](https://www.theriseunion.com/zh/blog/modelsphere-inference-efficiency-cache-aware-routing.html) |
+| 2026-11-13 13:00 | [企业需要怎样的推理服务？ModelSphere 生产推理实践](./articles/modelsphere-production-inference-practices/README.md) | [阅读](https://www.theriseunion.com/zh/blog/modelsphere-production-inference-practices.html) |
 | 2026-11-12 09:59 | [首批！睿思智联通过昇腾 950DT 认证，让每一份算力都用在刀刃上](./articles/riseunion-ascend-950dt-certification/README.md) | [阅读](https://www.theriseunion.com/zh/blog/riseunion-ascend-950dt-certification.html) |
 | 2026-11-05 10:00 | [睿思智联助力券商，从"买卡堆卡"转向"经营Token产能"](./articles/riseunion-securities-token-capacity-operations/README.md) | [阅读](https://www.theriseunion.com/zh/blog/riseunion-securities-token-capacity-operations.html) |
 | 2026-11-03 09:39 | [算力底座，正在成为产业AI落地的关键变量 睿思智联亮相2026人工智能与产业融合发展对接会](./articles/riseunion-ai-industry-integration-2026/README.md) | [阅读](https://www.theriseunion.com/zh/blog/riseunion-ai-industry-integration-2026.html) |
