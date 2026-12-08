@@ -6,10 +6,11 @@
 
 ## 文章目录
 
-共 120 篇，按发布时间倒序排列。
+共 121 篇，按发布时间倒序排列。
 
 | 发布时间（北京时间） | 文章 | 官网 |
 | --- | --- | --- |
+| 2026-12-07 10:07 | [已经用了 vLLM、SGLang，ModelSphere 能带来什么？](./articles/modelsphere-beyond-vllm-sglang/README.md) | [阅读](https://www.theriseunion.com/zh/blog/modelsphere-beyond-vllm-sglang.html) |
 | 2026-11-26 09:52 | [私有化大模型多模型乱局：Rise Router 如何平衡算力、成本与业务需求](./articles/rise-router-private-multi-model-routing/README.md) | [阅读](https://www.theriseunion.com/zh/blog/rise-router-private-multi-model-routing.html) |
 | 2026-11-23 10:03 | [同样的模型和算力，推理效率为什么不同？](./articles/modelsphere-inference-efficiency-cache-aware-routing/README.md) | [阅读](https://www.theriseunion.com/zh/blog/modelsphere-inference-efficiency-cache-aware-routing.html) |
 | 2026-11-13 13:00 | [企业需要怎样的推理服务？ModelSphere 生产推理实践](./articles/modelsphere-production-inference-practices/README.md) | [阅读](https://www.theriseunion.com/zh/blog/modelsphere-production-inference-practices.html) |
