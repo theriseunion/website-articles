@@ -6,10 +6,12 @@
 
 ## 文章目录
 
-共 121 篇，按发布时间倒序排列。
+共 123 篇，按发布时间倒序排列。
 
 | 发布时间（北京时间） | 文章 | 官网 |
 | --- | --- | --- |
+| 2026-12-28 09:40 | [睿思智联 Rise CAMP 入选 InfoQ 2026 年度 MaaS 服务 TOP10](./articles/rise-camp-infoq-2026-maas-top10/README.md) | [阅读](https://www.theriseunion.com/zh/blog/rise-camp-infoq-2026-maas-top10.html) |
+| 2026-12-24 10:10 | [国产算力不缺卡，缺的是可复用的资产｜HAIC 2026 圆桌实录](./articles/riseunion-haic-2026-reusable-compute-assets/README.md) | [阅读](https://www.theriseunion.com/zh/blog/riseunion-haic-2026-reusable-compute-assets.html) |
 | 2026-12-07 10:07 | [已经用了 vLLM、SGLang，ModelSphere 能带来什么？](./articles/modelsphere-beyond-vllm-sglang/README.md) | [阅读](https://www.theriseunion.com/zh/blog/modelsphere-beyond-vllm-sglang.html) |
 | 2026-11-26 09:52 | [私有化大模型多模型乱局：Rise Router 如何平衡算力、成本与业务需求](./articles/rise-router-private-multi-model-routing/README.md) | [阅读](https://www.theriseunion.com/zh/blog/rise-router-private-multi-model-routing.html) |
 | 2026-11-23 10:03 | [同样的模型和算力，推理效率为什么不同？](./articles/modelsphere-inference-efficiency-cache-aware-routing/README.md) | [阅读](https://www.theriseunion.com/zh/blog/modelsphere-inference-efficiency-cache-aware-routing.html) |
