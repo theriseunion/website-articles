@@ -32,12 +32,6 @@ MCP tool calls are incorporated into unified gateway governance. An Agent sessio
 
 RiseUnion will continue refining its enterprise MaaS infrastructure capabilities so that every enterprise can operate AI model services as reliably, efficiently and securely as essential utilities.
 
-![](./images/inline-02.gif)
-
-END
-
-![](./images/inline-03.gif)
-
 ### About RiseUnion
 
 Beijing RiseUnion Technology Co., Ltd. (RiseUnion) focuses on AI compute management and scheduling. It has completed compatibility certification with more than 10 domestic chip vendors and is a core contributor to the CNCF Sandbox project HAMi. The company is recognized as a national high-tech enterprise and a Beijing specialized and innovative SME, and leads the AIIC Compute Resource Pooling Working Group. It has achieved large-scale production deployments in finance, government and enterprise, defense, transportation, healthcare and other industries.
